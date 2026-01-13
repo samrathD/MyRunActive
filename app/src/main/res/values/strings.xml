@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Samrath_Dhillon_MyRuns2</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="user_profileTitle">
+        <font>Name, Email, Class, etc</font>
+    </string>
+
+    <string name="user_profileBody">
+        <font>User Profile</font>
+    </string>
+
+    <string name="privacy_settingTitle">
+        <font>Privacy Setting</font>
+    </string>
+
+    <string name="privacy_settingSummary">
+        <font>Posting your record anonymously</font>
+    </string>
+
+    <string name="unit_preferenceTitle">
+        <font>Unit Preference</font>
+    </string>
+    <string name="unit_preferenceSummary">
+        <font>Select the units</font>
+    </string>
+
+
+    <string-array name="inputType">
+        <item>Manual Entry</item>
+        <item>GPS</item>
+        <item>Automatic</item>
+    </string-array>
+    <string-array name="activityType">
+        <item>Running</item>
+        <item>Walking</item>
+        <item>Standing</item>
+        <item>Cycling</item>
+        <item>Hiking</item>
+        <item>Downhill Skiing</item>
+        <item>Cross-Country Skiing</item>
+        <item>Snowboarding</item>
+        <item>Skating</item>
+        <item>Swimming</item>
+        <item>Mountain Biking</item>
+        <item>Wheelchair</item>
+        <item>Elliptical</item>
+        <item>Others</item>
+    </string-array>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

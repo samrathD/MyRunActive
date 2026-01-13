@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        android:title="Account Preferences">
+        <Preference
+            android:key = "userProfile"
+            android:title = "@string/user_profileTitle"
+            android:summary = "@string/user_profileBody"
+            />
+        <CheckBoxPreference
+            android:key="privacySettings"
+            android:title="@string/privacy_settingTitle"
+            android:defaultValue="false"
+            android:summary="@string/privacy_settingSummary" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="Additional Settings">
+        <ListPreference
+            android:key = "unitPreference"
+            android:title = "@string/unit_preferenceTitle"
+            android:summary = "@string/unit_preferenceSummary"
+            android:entries="@array/unit_options"
+            android:entryValues="@array/unit_values"
+            android:defaultValue="@string/defaultValue"
+            />
+        <EditTextPreference
+            android:key = "commentPreference"
+            android:title = "Comments"
+            android:summary="Please enter your comments"
+            />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="Misc.">
+        <Preference
+            android:key = "webpagePreference"
+            android:title="Webpage"
+            android:summary="https://www.sfu.ca/computing.html">
+            <intent
+                android:action= "android.intent.action.VIEW"
+                android:data= "https://www.sfu.ca/computing.html"/>
+        </Preference>
+    </PreferenceCategory>
+
+</PreferenceScreen>

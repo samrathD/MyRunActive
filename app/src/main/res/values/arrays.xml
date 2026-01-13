@@ -1,0 +1,13 @@
+<resources>
+    <string-array name="unit_options">
+        <item>Metric</item>
+        <item>Imperial</item>
+    </string-array>
+    <string name="defaultValue">
+        metric
+    </string>
+    <string-array name="unit_values">
+        <item>metric</item>
+        <item>imperial</item>
+    </string-array>
+</resources>
